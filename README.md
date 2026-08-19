@@ -4,7 +4,7 @@ A real-time / near-real-time data pipeline that generates synthetic customer dat
 
 ## Architecture
 
-![Architecture Diagram](docs/Codex Image Aug 17, 2026, 04_38_24 AM.png)
+![Architecture Diagram](docs/img.png)
 
 **Flow:**
 
